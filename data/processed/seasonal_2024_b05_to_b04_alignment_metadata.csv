@@ -1,0 +1,4 @@
+season,year,b04_original_shape,b05_original_shape,b05_aligned_shape,b04_crs,b05_crs,resampling_method,alignment_target,b04_min,b04_max,b04_mean,b05_original_min,b05_original_max,b05_original_mean,b05_aligned_min,b05_aligned_max,b05_aligned_mean
+Spring,2024,"(896, 1144)","(448, 572)","(896, 1144)",EPSG:32618,EPSG:32618,bilinear,B04 10-meter grid,1059.0,15392.0,1401.81787109375,1061.0,9419.0,2008.550537109375,0.0,8788.1875,2006.7545166015625
+Summer,2024,"(896, 1144)","(448, 572)","(896, 1144)",EPSG:32618,EPSG:32618,bilinear,B04 10-meter grid,1038.0,11128.0,1373.580078125,1073.0,8349.0,1881.9385986328125,0.0,8279.8125,1880.261962890625
+Fall,2024,"(896, 1144)","(448, 572)","(896, 1144)",EPSG:32618,EPSG:32618,bilinear,B04 10-meter grid,0.0,10832.0,1334.5599365234375,947.0,8755.0,1811.8773193359375,0.0,8569.6875,1810.215576171875

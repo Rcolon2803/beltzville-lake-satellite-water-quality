@@ -1,0 +1,4 @@
+season,year,water_pixel_count,water_pixel_percent,formula,notes
+Spring,2024,36965,3.6062570242257745,NDWI > 0,First-pass possible-water mask using an exploratory NDWI threshold after masking zero-value pixels.
+Summer,2024,39502,3.853763424075924,NDWI > 0,First-pass possible-water mask using an exploratory NDWI threshold after masking zero-value pixels.
+Fall,2024,38500,3.75618917534574,NDWI > 0,First-pass possible-water mask using an exploratory NDWI threshold after masking zero-value pixels.

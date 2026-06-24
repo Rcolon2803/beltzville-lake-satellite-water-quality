@@ -1,0 +1,4 @@
+season,available_band_count,total_band_count,bands,scene_datetime,cloud_cover,platform,all_required_10m_bands_available
+Spring,3,3,"B03, B04, B08",2024-05-24T15:48:09.024000Z,1.406614,Sentinel-2B,True
+Summer,3,3,"B03, B04, B08",2024-08-27T15:49:31.024000Z,2.326376,Sentinel-2A,True
+Fall,3,3,"B03, B04, B08",2024-10-06T15:51:31.024000Z,0.000567,Sentinel-2A,True

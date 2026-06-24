@@ -1,0 +1,4 @@
+season,year,index,formula,pixel_scope,valid_pixel_count,min_value,max_value,mean_value,median_value,notes
+Spring,2024,NDCI,(B05_aligned - B04) / (B05_aligned + B04),Full valid study-area window,1024128,-0.3793661594390869,0.3676203489303589,0.1831116325303087,0.20488499104976654,B05 was aligned to the B04 10-meter grid before NDCI calculation.
+Summer,2024,NDCI,(B05_aligned - B04) / (B05_aligned + B04),Full valid study-area window,1024128,-0.3614158034324646,0.36417245864868164,0.15807215992532184,0.1701715886592865,B05 was aligned to the B04 10-meter grid before NDCI calculation.
+Fall,2024,NDCI,(B05_aligned - B04) / (B05_aligned + B04),Full valid study-area window,1024112,-0.3860081136226654,0.4800632894039154,0.15173564695560643,0.16528478264808655,B05 was aligned to the B04 10-meter grid before NDCI calculation.

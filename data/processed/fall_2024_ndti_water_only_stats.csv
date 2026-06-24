@@ -1,0 +1,2 @@
+season,year,index,mask_used,water_pixel_count,min_value,max_value,mean_value,median_value
+Fall,2024,NDTI,NDWI > 0,38500,-0.20722021162509918,0.08795220404863358,-0.024338207690746752,-0.022469528019428253

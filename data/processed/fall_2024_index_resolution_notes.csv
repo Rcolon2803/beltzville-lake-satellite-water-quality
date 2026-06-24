@@ -1,0 +1,4 @@
+indicator,formula,bands_used,band_resolutions,resolution_matching_needed,notes
+NDWI,(B03 - B08) / (B03 + B08),"B03, B08","10m, 10m",False,"Both bands are 10m, so this can be calculated directly after masking and scaling decisions."
+NDTI,(B04 - B03) / (B04 + B03),"B04, B03","10m, 10m",False,"Both bands are 10m, so this can be calculated directly after masking and scaling decisions."
+NDCI,(B05 - B04) / (B05 + B04),"B05, B04","20m, 10m",True,"B05 is 20m and B04 is 10m, so one band must be resampled or aligned before calculation."

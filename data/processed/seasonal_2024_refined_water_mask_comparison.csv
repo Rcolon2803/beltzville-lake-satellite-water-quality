@@ -1,0 +1,4 @@
+season,year,valid_pixel_count,original_threshold,original_water_pixel_count,original_water_pixel_percent,refined_threshold,refined_water_pixel_count,refined_water_pixel_percent,removed_pixel_count,removed_pixel_percent_of_original
+Spring,2024,1025024,0.0,36965,3.6062570242257745,0.02,31070,3.031148538961039,5895,15.947517922358989
+Summer,2024,1025024,0.0,39502,3.853763424075924,0.02,36313,3.542648757492507,3189,8.073008961571567
+Fall,2024,1024991,0.0,38514,3.7574964072855273,0.02,32509,3.17163760462287,6005,15.591732876356648

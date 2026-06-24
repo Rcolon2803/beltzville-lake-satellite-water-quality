@@ -1,0 +1,10 @@
+jupyter
+ipykernel
+nbformat
+numpy
+pandas
+matplotlib
+requests
+pystac-client
+planetary-computer
+rasterio

@@ -1,0 +1,22 @@
+{
+    "source_bbox_crs": "EPSG:4326",
+    "raster_crs": "EPSG:32618",
+    "study_bbox_lonlat": [
+        -75.69,
+        40.825,
+        -75.555,
+        40.905
+    ],
+    "study_bbox_projected": [
+        441816.5229241369,
+        4519478.882147653,
+        453256.590191006,
+        4528440.386345704
+    ],
+    "window_col_offset": 4185,
+    "window_row_offset": 7158,
+    "window_width": 1144,
+    "window_height": 896,
+    "full_raster_width": 10980,
+    "full_raster_height": 10980
+}

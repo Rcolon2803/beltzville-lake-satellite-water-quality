@@ -1,0 +1,20 @@
+{
+    "NDWI": {
+        "full_name": "Normalized Difference Water Index",
+        "formula": "(Green - NIR) / (Green + NIR)",
+        "purpose": "Helps identify water areas and separate water from land.",
+        "early_project_use": "Water masking and study-area validation."
+    },
+    "NDTI": {
+        "full_name": "Normalized Difference Turbidity Index",
+        "formula": "(Red - Green) / (Red + Green)",
+        "purpose": "May help highlight muddy or sediment-heavy water conditions.",
+        "early_project_use": "Exploring possible turbidity changes after storms or seasonal runoff."
+    },
+    "NDCI": {
+        "full_name": "Normalized Difference Chlorophyll Index",
+        "formula": "(Red Edge - Red) / (Red Edge + Red)",
+        "purpose": "May help explore possible chlorophyll or algal-bloom-related signals.",
+        "early_project_use": "Screening for possible algal activity patterns in warmer months."
+    }
+}

@@ -1,0 +1,4 @@
+season,scene_count,min_cloud_cover,mean_cloud_cover,max_cloud_cover
+Spring,1,1.406614,1.406614,1.406614
+Summer,4,2.326376,12.27850275,17.786948
+Fall,3,0.000567,0.0029096666666666667,0.006447

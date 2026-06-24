@@ -1,0 +1,13 @@
+season,band,asset_title,status_code,content_length_bytes,estimated_size_mb
+Spring,B03,Band 3 - Green - 10m,200,223135813,223.135813
+Spring,B04,Band 4 - Red - 10m,200,215113952,215.113952
+Spring,B05,Band 5 - Vegetation red edge 1 - 20m,200,59489924,59.489924
+Spring,B08,Band 8 - NIR - 10m,200,242129772,242.129772
+Summer,B03,Band 3 - Green - 10m,200,264587574,264.587574
+Summer,B04,Band 4 - Red - 10m,200,254234320,254.23432
+Summer,B05,Band 5 - Vegetation red edge 1 - 20m,200,69702143,69.702143
+Summer,B08,Band 8 - NIR - 10m,200,292001113,292.001113
+Fall,B03,Band 3 - Green - 10m,200,267885743,267.885743
+Fall,B04,Band 4 - Red - 10m,200,269322825,269.322825
+Fall,B05,Band 5 - Vegetation red edge 1 - 20m,200,70053830,70.05383
+Fall,B08,Band 8 - NIR - 10m,200,294409627,294.409627

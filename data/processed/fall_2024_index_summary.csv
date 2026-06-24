@@ -1,0 +1,5 @@
+season,year,result_type,index,formula,pixel_count,min_value,max_value,mean_value,median_value,notes
+Fall,2024,NDWI full study window,NDWI,(B03 - B08) / (B03 + B08),1024991,-0.6431863307952881,0.18168486654758453,-0.3950001146351529,-0.43097567558288574,"Calculated across the full study-area window, including water and surrounding land."
+Fall,2024,NDWI water mask,NDWI,NDWI > 0,38514,,,,,First-pass possible-water mask using an exploratory NDWI threshold.
+Fall,2024,NDTI full study window,NDTI,(B04 - B03) / (B04 + B03),1025008,-0.21468575298786163,0.4013581871986389,-0.02112439305351763,-0.025009332224726677,"Calculated across the full study-area window, including water and surrounding land."
+Fall,2024,NDTI water-only pixels,NDTI,"(B04 - B03) / (B04 + B03), masked by NDWI > 0",38500,-0.20722021162509918,0.08795220404863358,-0.024338207690746752,-0.022469528019428253,NDTI summarized only over pixels classified as possible water by the NDWI mask.

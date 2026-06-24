@@ -1,0 +1,2 @@
+season,year,index,formula,array_height,array_width,min_value,max_value,mean_value,median_value
+Fall,2024,NDWI,(B03 - B08) / (B03 + B08),896,1144,-0.6431863307952881,0.18168486654758453,-0.3950001146351529,-0.43097567558288574

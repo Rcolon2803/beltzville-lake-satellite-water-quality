@@ -1,0 +1,2 @@
+season,year,index,threshold,valid_pixel_count,water_pixel_count,non_water_pixel_count,water_pixel_percent
+Fall,2024,NDWI,0.0,1024991,38514,986477,3.7574964072855273

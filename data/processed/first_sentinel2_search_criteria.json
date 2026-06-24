@@ -1,0 +1,44 @@
+{
+    "study_site": "Beltzville Lake",
+    "region": "Carbon County, Pennsylvania",
+    "selected_source": "Sentinel-2 MSI",
+    "bounding_box": {
+        "min_longitude": -75.69,
+        "min_latitude": 40.825,
+        "max_longitude": -75.555,
+        "max_latitude": 40.905
+    },
+    "date_windows": [
+        {
+            "season": "Spring",
+            "start_date": "2024-04-01",
+            "end_date": "2024-05-31",
+            "reason": "Explore spring runoff and early-season water conditions."
+        },
+        {
+            "season": "Summer",
+            "start_date": "2024-07-01",
+            "end_date": "2024-08-31",
+            "reason": "Explore warmer-season water conditions and possible chlorophyll-related signals."
+        },
+        {
+            "season": "Fall",
+            "start_date": "2024-09-15",
+            "end_date": "2024-10-31",
+            "reason": "Explore late-season water conditions before winter."
+        }
+    ],
+    "max_cloud_cover_percent": 20,
+    "target_bands": [
+        "B03",
+        "B04",
+        "B05",
+        "B08"
+    ],
+    "planned_indicators": [
+        "NDWI",
+        "NDTI",
+        "NDCI"
+    ],
+    "notes": "These criteria are the first planned search settings for Sentinel-2 imagery. They may be adjusted depending on image availability, cloud cover, and data access workflow."
+}

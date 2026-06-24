@@ -1,0 +1,12 @@
+{
+    "name": "Beltzville Lake",
+    "region": "Carbon County, Pennsylvania",
+    "center_latitude": 40.866,
+    "center_longitude": -75.628,
+    "bounding_box": {
+        "min_longitude": -75.69,
+        "min_latitude": 40.825,
+        "max_longitude": -75.555,
+        "max_latitude": 40.905
+    }
+}

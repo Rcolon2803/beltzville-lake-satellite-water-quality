@@ -1,0 +1,16 @@
+{
+    "strategy_name": "Study-area-focused remote raster loading",
+    "reason": "Full Sentinel-2 band assets can be hundreds of megabytes each. The project should avoid downloading full satellite tiles when only the Beltzville Lake study area is needed.",
+    "preferred_approach": [
+        "Use selected scene metadata from Notebook 03.",
+        "Generate signed asset links when needed.",
+        "Read or clip only the Beltzville Lake study area.",
+        "Save smaller processed outputs instead of full-resolution raw tiles.",
+        "Keep large raw satellite data out of GitHub."
+    ],
+    "local_large_data_option": "If larger local downloads become necessary, use an external storage location instead of storing large raw satellite files directly in the GitHub project folder.",
+    "next_required_tools": [
+        "rasterio",
+        "possibly rioxarray later"
+    ]
+}

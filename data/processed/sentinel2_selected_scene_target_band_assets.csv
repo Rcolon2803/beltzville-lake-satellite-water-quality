@@ -1,0 +1,13 @@
+season,item_id,datetime,platform,cloud_cover,target_band,asset_available,asset_title,asset_type
+Spring,S2B_MSIL2A_20240524T154809_R054_T18TVL_20240524T213449,2024-05-24T15:48:09.024000Z,Sentinel-2B,1.406614,B03,True,Band 3 - Green - 10m,image/tiff; application=geotiff; profile=cloud-optimized
+Spring,S2B_MSIL2A_20240524T154809_R054_T18TVL_20240524T213449,2024-05-24T15:48:09.024000Z,Sentinel-2B,1.406614,B04,True,Band 4 - Red - 10m,image/tiff; application=geotiff; profile=cloud-optimized
+Spring,S2B_MSIL2A_20240524T154809_R054_T18TVL_20240524T213449,2024-05-24T15:48:09.024000Z,Sentinel-2B,1.406614,B05,True,Band 5 - Vegetation red edge 1 - 20m,image/tiff; application=geotiff; profile=cloud-optimized
+Spring,S2B_MSIL2A_20240524T154809_R054_T18TVL_20240524T213449,2024-05-24T15:48:09.024000Z,Sentinel-2B,1.406614,B08,True,Band 8 - NIR - 10m,image/tiff; application=geotiff; profile=cloud-optimized
+Summer,S2A_MSIL2A_20240827T154931_R054_T18TVL_20240827T221452,2024-08-27T15:49:31.024000Z,Sentinel-2A,2.326376,B03,True,Band 3 - Green - 10m,image/tiff; application=geotiff; profile=cloud-optimized
+Summer,S2A_MSIL2A_20240827T154931_R054_T18TVL_20240827T221452,2024-08-27T15:49:31.024000Z,Sentinel-2A,2.326376,B04,True,Band 4 - Red - 10m,image/tiff; application=geotiff; profile=cloud-optimized
+Summer,S2A_MSIL2A_20240827T154931_R054_T18TVL_20240827T221452,2024-08-27T15:49:31.024000Z,Sentinel-2A,2.326376,B05,True,Band 5 - Vegetation red edge 1 - 20m,image/tiff; application=geotiff; profile=cloud-optimized
+Summer,S2A_MSIL2A_20240827T154931_R054_T18TVL_20240827T221452,2024-08-27T15:49:31.024000Z,Sentinel-2A,2.326376,B08,True,Band 8 - NIR - 10m,image/tiff; application=geotiff; profile=cloud-optimized
+Fall,S2A_MSIL2A_20241006T155131_R054_T18TVL_20241006T204347,2024-10-06T15:51:31.024000Z,Sentinel-2A,0.000567,B03,True,Band 3 - Green - 10m,image/tiff; application=geotiff; profile=cloud-optimized
+Fall,S2A_MSIL2A_20241006T155131_R054_T18TVL_20241006T204347,2024-10-06T15:51:31.024000Z,Sentinel-2A,0.000567,B04,True,Band 4 - Red - 10m,image/tiff; application=geotiff; profile=cloud-optimized
+Fall,S2A_MSIL2A_20241006T155131_R054_T18TVL_20241006T204347,2024-10-06T15:51:31.024000Z,Sentinel-2A,0.000567,B05,True,Band 5 - Vegetation red edge 1 - 20m,image/tiff; application=geotiff; profile=cloud-optimized
+Fall,S2A_MSIL2A_20241006T155131_R054_T18TVL_20241006T204347,2024-10-06T15:51:31.024000Z,Sentinel-2A,0.000567,B08,True,Band 8 - NIR - 10m,image/tiff; application=geotiff; profile=cloud-optimized

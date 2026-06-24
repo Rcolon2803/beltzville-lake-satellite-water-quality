@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environment files
+.env
+
+# Raw and external downloaded data
+data/raw/*
+data/external/*
+
+# Keep folder placeholders if present
+!data/raw/.gitkeep
+!data/external/.gitkeep
+
+# Temporary or sensitive satellite access outputs
+data/processed/*signed*
+data/processed/*token*
+data/processed/*credential*
+data/processed/*sas*
+# Cached remote STAC metadata
+data/processed/stac_item_cache/
+
+# Large raster or array outputs
+*.tif
+*.tiff
+*.jp2
+*.SAFE
+*.zip
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/

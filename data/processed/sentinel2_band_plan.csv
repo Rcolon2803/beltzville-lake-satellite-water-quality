@@ -1,0 +1,5 @@
+band,common_name,spatial_resolution,planned_use
+B03,Green,10 m,Used in NDWI and NDTI calculations.
+B04,Red,10 m,Used in NDTI and NDCI calculations.
+B08,Near Infrared,10 m,Used in NDWI calculations.
+B05,Red Edge 1,20 m,Used in NDCI calculations.

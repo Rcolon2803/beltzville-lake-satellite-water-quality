@@ -1,0 +1,5 @@
+route,example_tools,strengths,project_role,difficulty,priority
+STAC-based Python search,"pystac-client, planetary-computer, stackstac, rioxarray","Search by location, date, collection, and cloud cover; good fit for Python workflows.",Preferred first route for searching Sentinel-2 imagery.,Medium,1
+Copernicus Data Space Ecosystem,"Copernicus APIs, STAC browser, openEO",Official Copernicus data access ecosystem with multiple access options.,Backup or future route if the first STAC workflow is not enough.,Medium to High,2
+NASA Earthdata / Harmonized Landsat Sentinel,"NASA Earthdata, earthaccess",Useful for broader NASA-based workflows and future Landsat/Sentinel comparison.,Future expansion route after the first Sentinel-2 workflow works.,Medium to High,3
+Manual download,Browser download portals,"Simple conceptually, but not ideal for reproducible Python workflows.",Avoid unless needed for a small one-off test.,Low to Medium,4

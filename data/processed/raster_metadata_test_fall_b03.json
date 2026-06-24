@@ -1,0 +1,31 @@
+{
+    "season": "Fall",
+    "band": "B03",
+    "asset_title": "Band 3 - Green - 10m",
+    "driver": "GTiff",
+    "width": 10980,
+    "height": 10980,
+    "count": 1,
+    "crs": "EPSG:32618",
+    "bounds": {
+        "left": 399960.0,
+        "bottom": 4490220.0,
+        "right": 509760.0,
+        "top": 4600020.0
+    },
+    "transform": [
+        10.0,
+        0.0,
+        399960.0,
+        0.0,
+        -10.0,
+        4600020.0,
+        0.0,
+        0.0,
+        1.0
+    ],
+    "dtypes": [
+        "uint16"
+    ],
+    "nodata": 0.0
+}

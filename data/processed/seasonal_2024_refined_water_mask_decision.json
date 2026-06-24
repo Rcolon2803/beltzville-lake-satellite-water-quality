@@ -1,0 +1,13 @@
+{
+    "project": "Beltzville Lake satellite water-quality monitoring",
+    "year": 2024,
+    "original_threshold": 0.0,
+    "selected_refined_threshold": 0.02,
+    "selection_reason": "NDWI > 0.02 reduced weaker possible false-positive pixels while preserving the main Beltzville Lake shape across Spring, Summer, and Fall 2024. Higher thresholds such as 0.05 and 0.10 removed too much of the lake area.",
+    "limitations": [
+        "The refined mask is not an official lake boundary.",
+        "The threshold is exploratory and based on satellite-index behavior.",
+        "Shoreline and mixed pixels may still affect the mask.",
+        "Future work should compare the mask with an official lake boundary or field context."
+    ]
+}

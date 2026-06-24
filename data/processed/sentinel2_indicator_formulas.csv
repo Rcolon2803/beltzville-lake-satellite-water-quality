@@ -1,0 +1,4 @@
+indicator,full_name,formula,sentinel2_formula,bands_needed,early_project_use
+NDWI,Normalized Difference Water Index,(Green - NIR) / (Green + NIR),(B03 - B08) / (B03 + B08),"B03, B08",Water masking and separating water from land.
+NDTI,Normalized Difference Turbidity Index,(Red - Green) / (Red + Green),(B04 - B03) / (B04 + B03),"B04, B03",Exploring possible muddy or sediment-heavy water conditions.
+NDCI,Normalized Difference Chlorophyll Index,(Red Edge - Red) / (Red Edge + Red),(B05 - B04) / (B05 + B04),"B05, B04",Exploring possible chlorophyll or algal-bloom-related signals.

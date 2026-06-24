@@ -1,0 +1,4 @@
+season,year,total_pixels,valid_ndci_pixel_count,invalid_ndci_pixel_count,valid_ndci_pixel_percent,b04_zero_or_invalid_pixels,b05_aligned_zero_or_invalid_pixels
+Spring,2024,1025024,1024128,896,99.91258741258741,0,896
+Summer,2024,1025024,1024128,896,99.91258741258741,0,896
+Fall,2024,1025024,1024112,912,99.91102647352648,16,896

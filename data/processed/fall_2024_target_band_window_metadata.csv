@@ -1,0 +1,5 @@
+season,band,asset_title,array_height,array_width,crs,data_type,min_value,max_value,mean_value,window_col_offset,window_row_offset,window_width,window_height
+Fall,B03,Band 3 - Green - 10m,896,1144,EPSG:32618,uint16,703.0,11968.0,1386.8448036338661,4185,7158,1144,896
+Fall,B04,Band 4 - Red - 10m,896,1144,EPSG:32618,uint16,787.0,10832.0,1334.5807076627696,4185,7158,1144,896
+Fall,B05,Band 5 - Vegetation red edge 1 - 20m,448,572,EPSG:32618,uint16,947.0,8755.0,1811.8773531156344,2092,3579,572,448
+Fall,B08,Band 8 - NIR - 10m,896,1144,EPSG:32618,uint16,933.0,10695.0,3335.2738931366225,4185,7158,1144,896

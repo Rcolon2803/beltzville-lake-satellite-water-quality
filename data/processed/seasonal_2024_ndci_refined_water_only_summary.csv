@@ -1,0 +1,4 @@
+season,year,index,formula,pixel_scope,refined_mask_threshold,water_pixel_count,min_value,max_value,mean_value,median_value,notes
+Spring,2024,NDCI,(B05_aligned - B04) / (B05_aligned + B04),Refined water-mask pixels only,0.02,31069,-0.3793661594390869,0.15164795517921448,0.0004630820123239742,-0.0010560867376625538,NDCI summarized only over pixels included in the refined NDWI > 0.02 seasonal water mask.
+Summer,2024,NDCI,(B05_aligned - B04) / (B05_aligned + B04),Refined water-mask pixels only,0.02,36271,-0.19462282955646515,0.16283833980560303,0.0033702199852353853,0.001175746088847518,NDCI summarized only over pixels included in the refined NDWI > 0.02 seasonal water mask.
+Fall,2024,NDCI,(B05_aligned - B04) / (B05_aligned + B04),Refined water-mask pixels only,0.02,32450,-0.3860081136226654,0.21103018522262573,-0.0025499011775929315,-0.00466272933408618,NDCI summarized only over pixels included in the refined NDWI > 0.02 seasonal water mask.

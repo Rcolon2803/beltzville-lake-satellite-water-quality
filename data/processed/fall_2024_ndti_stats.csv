@@ -1,0 +1,2 @@
+season,year,index,formula,array_height,array_width,min_value,max_value,mean_value,median_value
+Fall,2024,NDTI,(B04 - B03) / (B04 + B03),896,1144,-0.21468575298786163,0.4013581871986389,-0.02112439305351763,-0.025009332224726677

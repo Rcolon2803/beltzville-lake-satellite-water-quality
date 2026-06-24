@@ -1,0 +1,4 @@
+season,year,refined_threshold,valid_pixel_count,refined_water_pixel_count,refined_water_pixel_percent,mask_file,array_key,notes
+Spring,2024,0.02,1025024,31070,3.031148538961039,seasonal_2024_refined_water_masks.npz,Spring,Refined NDWI water mask using NDWI > 0.02.
+Summer,2024,0.02,1025024,36313,3.542648757492507,seasonal_2024_refined_water_masks.npz,Summer,Refined NDWI water mask using NDWI > 0.02.
+Fall,2024,0.02,1024991,32509,3.17163760462287,seasonal_2024_refined_water_masks.npz,Fall,Refined NDWI water mask using NDWI > 0.02.

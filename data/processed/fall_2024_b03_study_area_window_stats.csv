@@ -1,0 +1,2 @@
+season,band,asset_title,array_height,array_width,crs,data_type,min_value,max_value,mean_value,display_min_2nd_percentile,display_max_98th_percentile
+Fall,B03,Band 3 - Green - 10m,896,1144,EPSG:32618,uint16,703.0,11968.0,1386.8448036338661,1057.0,1835.0
